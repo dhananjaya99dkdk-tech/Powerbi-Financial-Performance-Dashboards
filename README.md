@@ -78,6 +78,7 @@ The dashboard is built using a structured financial dataset containing:
 - Units Sold
 
 ---
+https://github.com/dhananjaya99dkdk-tech/Powerbi-Financial-Performance-Dashboards/blob/Project-Results/Financial_Performance_Dataset_15000.xlsx
 
 # 🛠️ Tools & Technologies
 
