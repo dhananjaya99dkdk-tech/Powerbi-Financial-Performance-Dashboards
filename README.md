@@ -239,8 +239,11 @@ This dashboard helps organizations:
 - Profit Analysis
 - Budget vs Actual
 - CFO Dashboard
-
-*(Add dashboard screenshots in the `/Images` folder and reference them here.)*
+https://github.com/dhananjaya99dkdk-tech/Powerbi-Financial-Performance-Dashboards/blob/Project-Results/Budget%20Vs%20Actual.jpg
+https://github.com/dhananjaya99dkdk-tech/Powerbi-Financial-Performance-Dashboards/blob/Project-Results/CfO%20Dashboard.jpg
+https://github.com/dhananjaya99dkdk-tech/Powerbi-Financial-Performance-Dashboards/blob/Project-Results/Executive%20Overview.jpg
+https://github.com/dhananjaya99dkdk-tech/Powerbi-Financial-Performance-Dashboards/blob/Project-Results/Profit%20analysis.jpg
+https://github.com/dhananjaya99dkdk-tech/Powerbi-Financial-Performance-Dashboards/blob/Project-Results/Revenue%20Analysis.jpg
 
 ---
 
